@@ -8,7 +8,7 @@ const PORT = 5000;
 app.use(express.json());
 
 // MongoDB Connection
-mongoose.connect("mongodb+srv://swethareddyyellaturu_db_user:krXRtyjz8V5j3Jrd@cluster0.qxuhexk.mongodb.net/taskmanager")
+mongoose.connect("mongodb+srv://swethareddyyellaturu_db_user:swetha@cluster0.qxuhexk.mongodb.net/taskmanager")
 .then(() => {
     console.log("MongoDB connected successfully!");
 
